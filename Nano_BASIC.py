@@ -59,6 +59,15 @@ while True:
         ext_data = ""
         temp_int = 0
 
+    elif code.startswith("input "):
+        data=code.replace("input ", "")
+        for x in range(1, len(variables), 3):
+            if variables[x] == data:
+                variables[x + 1] = input()
+                break
+                
+
+
     elif command.lower() == "int":
         data = code.replace(command + " ", "")
         for i in range(len(data)):
