@@ -1,7 +1,12 @@
 __version__
-int iterations = 1001
+int iterations = 1
 int pi = 3.0
 int k = 1
+
+print number of iterations !nl
+print > 
+
+input iterations
 
 :x
 
