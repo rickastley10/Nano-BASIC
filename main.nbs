@@ -1,0 +1,22 @@
+__version__
+int iterations = 1001
+int pi = 3.0
+int k = 1
+
+:x
+
+print !pi! !end=r
+
+int sign = (-1) ** (!k! - 1)
+int denominator = (2 * !k!) * (2 * !k! + 1) * (2 * !k! + 2)
+int pi = !pi! + !sign! * (4 / !denominator!)
+
+int k = !k! + 1
+if !k! == !iterations! goto :exit
+
+goto x
+
+
+:exit
+print !pi! !nl
+return 0;
